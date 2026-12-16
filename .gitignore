@@ -4,9 +4,14 @@
 # OS Files
 .DS_Store
 
-# Jekyll
-_site
-.sass-cache
-.jekyll-cache
-.jekyll-metadata
-vendor
+# Next.js
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.outstatic
+
+# Secrets
+.env
+.env.local
