@@ -7,7 +7,6 @@ const isStaticExport = process.env.STATIC_EXPORT === '1'
 
 const nextConfig: NextConfig = {
   output: isStaticExport ? 'export' : undefined,
-  trailingSlash: true,
   images: { unoptimized: true },
   pageExtensions: isStaticExport ? ['tsx', 'ts'] : ['cms.tsx', 'cms.ts', 'tsx', 'ts'],
 }

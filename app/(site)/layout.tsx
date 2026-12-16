@@ -19,7 +19,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
             <Link className="site-title" href="/">{site.title}</Link>
             <nav className="site-nav">
               {navPages.map((page) => (
-                <Link key={page.slug} className="page-link" href={`/${page.slug}/`}>{page.title}</Link>
+                <Link key={page.slug} className="page-link" href={`/${page.slug}`}>{page.title}</Link>
               ))}
               <a className="page-link" href="/online-cv/">Résumé</a>
               <a className="page-link" href="https://khaledelansari.blogspot.com/">Blog</a>

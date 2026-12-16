@@ -13,7 +13,7 @@ export default function HomePage() {
             {posts.map((post) => (
               <li key={post.slug}>
                 <span className="post-meta">{formatDate(post.publishedAt)}</span>
-                <h3><Link className="post-link" href={`/posts/${post.slug}/`}>{post.title}</Link></h3>
+                <h3><Link className="post-link" href={`/posts/${post.slug}`}>{post.title}</Link></h3>
               </li>
             ))}
           </ul>
