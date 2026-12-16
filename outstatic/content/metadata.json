@@ -1,0 +1,24 @@
+{
+  "commit": "",
+  "generated": "2026-12-16T15:02:23.018Z",
+  "metadata": [
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "1710675129",
+        "path": "outstatic/content/posts/welcome-aboard.md"
+      },
+      "author": {
+        "name": "Khaled Al-Ansari",
+        "picture": ""
+      },
+      "collection": "posts",
+      "coverImage": "",
+      "description": "",
+      "publishedAt": "2021-02-27T00:02:00.000Z",
+      "slug": "welcome-aboard",
+      "status": "published",
+      "title": "Welcome Aboard!"
+    }
+  ]
+}
