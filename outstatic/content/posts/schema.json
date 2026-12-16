@@ -1,0 +1,13 @@
+{
+  "title": "posts",
+  "type": "object",
+  "properties": {
+    "description": {
+      "title": "Description",
+      "description": "",
+      "required": false,
+      "fieldType": "String",
+      "dataType": "string"
+    }
+  }
+}
