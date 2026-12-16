@@ -1,0 +1,18 @@
+[
+  {
+    "title": "About",
+    "slug": "about",
+    "path": "outstatic/content/_singletons/about.md",
+    "directory": "outstatic/content/_singletons",
+    "publishedAt": "2021-02-25T00:00:00.000Z",
+    "status": "published"
+  },
+  {
+    "title": "Projects",
+    "slug": "projects",
+    "path": "outstatic/content/_singletons/projects.md",
+    "directory": "outstatic/content/_singletons",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "status": "published"
+  }
+]
