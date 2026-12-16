@@ -8,6 +8,13 @@
       "required": false,
       "fieldType": "String",
       "dataType": "string"
+    },
+    "coverImage": {
+      "title": "Cover Image",
+      "description": "",
+      "required": false,
+      "fieldType": "Image",
+      "dataType": "image"
     }
   }
 }
